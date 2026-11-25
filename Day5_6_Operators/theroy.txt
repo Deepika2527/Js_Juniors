@@ -1,0 +1,34 @@
+Operators:
+These are special symbols like(+,*,%,>,<,etc...)that we use to perform some operations between operands
+
+Operands??
+suppose a + b = here a and b are operands, 10 +90  here 10 and 90 are the operands and + is an opertor
+
+
+Why do we need and operators??
+1. To perform calculations
+quantity = 2
+price = 500
+
+total = price * quantity
+
+2. compare the values
+age > 18
+
+3. comnine comdition
+
+4. increas the value - like add to cart
+
+
+
+
+Types of operators
+1. Arthematics Operators... +,*,/,%,-,**(exponential)
+2. Comparsion Operators - >, <, >=,<=,==,===,!=
+3. Ternary Operators - short circut- if-else
+(cond)? exp1-T: exp2-F;
+4. Logical - &&, ||, !
+5. Unary operators - ++ , --
+6. Assigmnet operators- +=, /=, %=,*=,
+7. Bitwise Operators
+

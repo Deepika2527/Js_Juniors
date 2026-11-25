@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Non-primitive</title>
+</head>
+<body>
+
+
+
+    <script>
+
+        //array
+        let arr = [1,2,3,4,5,6,7]
+        console.log(arr);
+        console.log(typeof(arr));
+        console.log("Accessing through index value:", arr[0]);
+        console.log("Length:", arr.length);
+        let ar =[1234,56789]
+        console.log(ar);
+       
+
+        let ar3 = [1,"Hello",false,[123,456],{name:"John",age:30},null,undefined]
+        console.log(ar3);
+        console.log(ar3[1]);
+
+        let a = [11,34,67,890,undefined,null,NaN]
+        console.log(a);
+        console.log(a[4])
+        console.log(a[6])
+        console.log(a[7])
+
+        let nested = [34,"html",[1,2,3,4,5],90.9,"testing",[12,34,[123,456]]]
+        console.log(nested);
+        console.log(nested[2])
+        console.log(nested[2][0])
+        console.log(nested[2][1])
+        console.log(nested[2][2])
+        console.log(nested[5]);
+         console.log(nested[5][2]);
+         console.log(nested[5][2][0]);
+         console.log(nested[5][2][1]);
+
+
+
+         let fruits = ["Mango","Kiwi","Grapes","Orange"]
+         console.log(fruits);
+         console.log(fruits[2]);
+         fruits[2]= "GreenGrapes";
+         console.log(fruits);    
+
+
+         console.log("-----------------------------");
+
+         console.log("We are learning objects.....");
+
+         let details = {
+            name: "rachel",
+            age: 18,
+            role:"Developer"
+         }
+
+         console.log(details);
+         console.log(details.age);
+         console.log(details.name);
+         details.name= "Rachel"
+         console.log(details);
+          console.log(details.role);
+          console.log(details["name"]);
+          console.log(details.length);
+          console.log("keys", Object.keys(details));
+             console.log("keys", Object.keys(details), "length:",Object.keys(details).length );
+          console.log("value", Object.values(details));
+          
+          
+          
+
+
+
+          console.log("Array of objects--------------------------");
+          let items= [
+            {
+                prodct: "laptop",
+                price:55000,
+                quantity: 1,
+                description : {
+                    os : "windows",
+                    features : "hdjkdhdksasdhsa",
+                    storage: ["12gb","16gb"]
+                }
+            },
+            {
+               prodct: "mobile",
+                price: 30000,
+                quantity: 1
+            },
+            {
+                prodct: "Headphone",
+                price:5000,
+                quantity: 4
+            }
+          ]
+          console.log(items);
+          console.log(items[0]);
+          console.log(items[0].prodct);
+          console.log(items[0].quantity);
+          console.log(items[2]);
+          console.log(items[2].prodct);
+          console.log(items.length);
+
+          console.log(items[0]);
+          console.log(items[0].description);
+          console.log(items[0].description.os);
+           console.log(items[0].description.features);
+            console.log(items[0].description.storage);
+            console.log(items[0].description.storage[1]);
+
+             console.log(items[0].description.storage[2]);
+             items[0].description.storage[2] = "32gb";
+             console.log(items[0].description.storage[2]);
+             console.log(items[0].description.storage);
+             
+
+          
+        
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+
+         
+         
+        //  console.log(details.length);
+         
+         
+         
+         
+
+
+
+         
+         
+        
+        
+
+        
+
+
+    </script>
+    
+</body>
+</html>

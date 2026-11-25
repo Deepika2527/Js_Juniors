@@ -1,0 +1,7 @@
+Type Casting-
+Converting one datatype into another datatype is called Tc...
+
+
+TypeCasting can be classifed into 2 ways
+1. Type Cohersion - Implictly the js will be conversting the Dt
+2. Type Converstion- Manulally- Number(),string(),Boolen(),parseInt(),parseFloat(),toString()

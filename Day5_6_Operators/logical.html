@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Logical</title>
+  </head>
+  <body>
+    <script>
+      let a = 100;
+      let b = 20;
+
+      console.log(a > b && b < a);
+      console.log((a = b) && (b < a));
+      console.log((a > b) && (b = a));
+      console.log((a = b) && (b = a));
+      console.log(a && b);
+      console.log(a && b && []);
+      console.log(a && b && [] && 0);
+      console.log(a && b && [] && 0 && []);
+      console.log(a && b && [] && {} && "hllo");
+      console.log([] && {} && "");
+      console.log([] && {} && undefined && 11);
+
+
+
+      console.log("Logica or-||");
+      let m = 23
+      let n = 24
+      console.log((m<n) || (n>m));
+      console.log((m<n) || (n<m));
+      console.log((m>n) || (m>n));
+      console.log((m>n) || (m>n) || [] );
+         console.log((m>n) || (m>n) || [] || 30);
+
+
+
+         console.log("Not--!");
+         console.log("");
+         console.log(!0);
+         console.log(0);
+         console.log([]);
+         console.log(![]);
+         console.log(!"");
+         
+         
+         
+         
+         
+         
+         
+      
+      
+      
+      
+      
+      
+      
+      
+      
+
+      //    console.log(a&&b);
+    </script>
+  </body>
+</html>
