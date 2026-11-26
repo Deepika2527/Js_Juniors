@@ -1,0 +1,58 @@
+Control statements:
+Cstatements in js are the statemenst that control the flow of exection
+
+They we help us to decide which block of code should be executed
+How many times the code should repeat/work
+when to stop or skip
+
+
+we clasify the control staemnts into 3 types
+1. Conditional - if, if-eles,nested-if,switch,elseif - Making decisions
+2. Loops- for,while,do-while  - looping
+3. Jumping Statements(Transfer Control)- break,continue,return - transfer control
+
+
+---------------------------------------------------------------------
+1. Conditional
+
+
+block - { } - compound statements
+
+a. if- 
+
+syntax:
+
+if(Condition){
+    //block of code
+}
+
+if(true){
+    console.log("Execute me")
+}
+
+
+---------------------------------------------------------------------------------------------------------------------------
+b. if-else-
+
+
+if-else - to check the condtion whether it is True or false
+
+syntax:
+(if true){
+    //block of code
+}
+else{
+    //block of code
+}
+
+
+task--
+1. take person who is eligible for vote- 
+age and citizen 
+
+
+2. take a number  +ve, -ve and zero -using if
+3. even or odd-
+
+4. Take marks- pass or fail
+5. divisible by 3 and 5
