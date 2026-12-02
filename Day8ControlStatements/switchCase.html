@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Switch</title>
+  </head>
+  <body>
+    <script>
+      let color = prompt("Enter the color");
+      switch (color) {
+        case "Red":
+          console.log("Stop...🛑");
+          break;
+        case "Green":
+          console.log("Gooooooo..✅");
+          break;
+        case "Orange":
+          console.log("Ready to start..🟠");
+          break;
+        default:
+          console.log("The Color you have choosen is out of the range");
+      }
+
+    //   let day = "Sunday";
+      let day = prompt("Enter the day")
+      console.log(day);
+      console.log(typeof day);
+      
+      
+
+      switch (day) {
+        case "Monday": {
+          console.log("OOpsss offcie");
+          break;
+        }
+        case "Thursday": {
+          console.log("Waiting for friday");
+          break;
+        }
+        case "Friday":{
+            console.log("⭐");
+          break;
+        }
+        default:
+            console.log("Weekend");
+            
+      }
+
+      
+    </script>
+  </body>
+</html>

@@ -38,7 +38,7 @@ b. if-else-
 if-else - to check the condtion whether it is True or false
 
 syntax:
-(if true){
+(if true//condition){
     //block of code
 }
 else{
@@ -56,3 +56,77 @@ age and citizen
 
 4. Take marks- pass or fail
 5. divisible by 3 and 5
+
+
+
+
+Ternary Operator:
+
+
+syntax:
+(Condition) ? true :false
+
+
+
+(Condtion)? t : (condition) ? t: f
+
+
+
+Nested if else:
+
+ Syntax:
+
+
+
+ if(condtion){
+
+   if(condtion)
+   {
+
+   }
+   else{
+
+   }
+
+    else{
+
+    }
+ }
+
+ --------------------------------------------------------------------------------
+ else if
+ Mutliple condtions and whe we want to check one among them
+
+ synatx:
+
+ if(condition){
+    //block of code
+ }
+ else if(codtion){
+
+ }
+ elseif(condtion){
+    //block of code
+ }
+ else{
+    //block of code
+ }
+
+ -----------------------------------------------------------------------
+ SwitchCase:
+
+
+ switch(expression){
+    case v1:
+    //block of code;
+    break;
+    case v2:
+    //block of code;
+    break;
+    case v3: 
+    //block of code;
+    break;
+    deafult: 
+    //block of code;
+    
+ }

@@ -1,0 +1,55 @@
+Looping:
+
+
+
+for 
+while
+do-while
+
+----------------------------------------------------------------------------
+for - Case when you know for how many times you need to iterate over the elements at that time we use for Looping
+
+synatx:
+Initialisation  - let x = 10
+condition       - x<=20
+inc/dec         -x++, x--
+
+
+syntax: 
+for(Initialisation;condition;inc/dec){
+
+}
+example- for(let i=0;i<=5;i++){
+    //block of code
+}
+
+-----------------------------------------------------------------------------------------
+
+while - We use this loop when we need to exectute the block of code repeatedly as long as the condition is true
+
+This is generally used when we dont know exactly how many times the loop should run before in hand
+
+
+
+syntax:
+Initialisation
+
+while(condition){
+    //block of code
+    inc/dec
+}
+--------------------------------------------------------------------------------------
+
+do-while: ececutes the block of code atleadt for 1 time even the condition is false.
+
+
+
+this is unlike for and while because this will check the condition after eexecutin the code
+
+
+syntx:
+Initialisation
+do{
+    //block of code
+    inc/dec
+}while(condtion);

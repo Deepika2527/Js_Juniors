@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BreakContinue</title>
+  </head>
+  <body>
+    <script>
+      for (let i = 1; i <= 10; i++) {
+        if (i === 5) {
+          break;
+        }
+        console.log(i);
+      }
+
+      let students = ["Priya", "Madhav", "deepika", "rachel"];
+      for (let j = 0; j < students.length; j++) {
+        if (students[j] === "deepika") {
+          console.log("student found",students[j]);
+          break;
+        }
+        console.log("Seraching.....",students[j]);
+      }
+
+      console.log("Continue.............")
+      for(let i=0;i<=10;i++){
+        if(i === 3){
+            continue
+        }
+        console.log("NUMVER ARE.....", i);
+        
+      }
+
+      let std = [
+        {name:"abc", present:true},
+        {name:"abcd", present:true},
+        {name:"abcde", present:true},
+        {name:"abcdef", present:false},
+        {name:"abcdefg", present:true},
+      ]
+      console.log(std);
+      for(m=0;m<std.length;m++){
+        if(std[m].present=== false){
+            continue
+        }
+        console.log(std[m],"present");
+        
+      }
+      
+    </script>
+  </body>
+</html>
