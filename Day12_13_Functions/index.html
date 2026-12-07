@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      //   console.log("Hi Rachel...");
+      //   console.log("Good evene...");
+
+      //   console.log("Hi Madhav...");
+      //   console.log("Good evene...");
+
+      //   console.log("Hi Test...");
+      //   console.log("Good evene...");
+
+      //   console.log("This is function");
+      //   greet()
+
+      function greet() {
+        console.log("Hello im the Function");
+      }
+
+      greet();
+
+      function display() {
+        console.log("Functions are the heart of js");
+      }
+      display();
+
+      function print() {
+        console.log("Using for loop");
+        for (let i = 1; i <= 5; i++) {
+          // console.log(i);
+          console.log("Hello");
+        }
+      }
+      print();
+
+      console.log("Fucntion with parameter");
+      function message(name, greet) {
+        console.log("HI", name, greet, "Welcome to the seminar...");
+        console.log("name,greet are parameters");
+        console.log("user1,GoodEvening are the arguments");
+      }
+      message("User1", "Good evening");
+
+      function calculateGst(price, tax) {
+        let total_Price = price + (price * tax) / 100;
+        console.log(total_Price);
+      }
+      calculateGst(1000, 10);
+      calculateGst(500, 10);
+      calculateGst(9000, 20);
+     console.log("This is Cart example");
+     
+      let discount = 20;
+      function finalDiscount(cart) {
+        for (let i = 0; i < cart.length; i++) {
+        //   console.log(cart[i]);
+          discount_amount = cart[i] - discount;
+        //   total_Price = cart[i]-discount_amount
+          
+          console.log(discount_amount);
+
+        }
+      }
+      finalDiscount([100, 200, 100, 1000]);
+
+
+      function newJoinee(name="Rachel",role="Developer"){
+        console.log(name, ":", role);
+        
+      }
+      newJoinee("RACHEL")
+      newJoinee("Deepika","TL")
+      newJoinee("Madhav","Tester")
+    //   newJoinee("UI DEginer", "Ramu")
+
+
+
+    greet();
+
+
+    calculateGst(10000,100)
+
+
+
+      //   function greet(name, mes) {
+      //     console.log("Hello", name, mes);
+      //   }
+      //   greet("Rachel", "Goood evening...");
+      //   greet("Madhav", "Good Morning");
+      //   greet("xyz","Good aternoon")
+    </script>
+  </body>
+</html>

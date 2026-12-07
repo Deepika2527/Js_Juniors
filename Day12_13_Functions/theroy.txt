@@ -1,0 +1,170 @@
+Function 
+Function declaration
+calling a function/Invoking a function
+Return
+
+
+--------------------------------------------------------------------------------------------
+Functions in JavaScript are called first-class citizens (or first-class objects) because the language treats them just like any other data type—such as numbers, strings, or objects.
+In JavaScript, anything you can do with a regular variable, you can also do with a function. Specifically, functions can be:
+• Assigned to variables: You can store a function inside a variable.javascript
+const greet = function() {
+  console.log("Hello!");
+};
+Use code with caution.
+• Passed as arguments: You can pass a function into another function (commonly known as a callback function).javascript
+function runTask(callback) {
+  callback();
+}
+runTask(greet); // Outputs: Hello!
+Use code with caution.
+• Returned from other functions: A function can create and return a new function, which is the foundation for closures and higher-order functions.javascript
+function createMultiplier(multiplier) {
+  return function(number) {
+    return number * multiplier;
+  };
+}
+const double = createMultiplier(2);
+console.log(double(5)); // Outputs: 10
+Use code with caution.
+• Stored in data structures: You can place functions inside arrays or as properties inside objects (where they are called methods).javascript
+const actions = [greet, function() { console.log("Goodbye!"); }];
+Use code with caution.
+• Given properties: Because functions are technically a special type of object in JavaScript, you can even attach custom properties directly to them.javascript
+greet.language = "English";
+Use code with caution.
+----------------------------------------------------------------------------------------------------------------------------
+Types of funtion
+
+
+
+Function:
+A function is a re-useble block of code, that perfoms a task repeatedly - which can be excuted when we call it
+
+syntax:
+
+function funtionName(p1,p2){
+    //block of code
+}
+
+function - keyword
+functionName - sumNumber,display,greet,
+()- placeholders, parameters - p1,p2,...... These are optional
+{ } - define the code/logic - block
+
+
+Function Declartion/Function Statement
+
+
+function display(){
+    console.log("Hello)
+}
+
+
+function Invoking/caaling the function
+whenw e call the functio with its name is called function Invokation of a function/function calling
+display()
+
+
+Rule for function name
+A function can be a camelCase - addNumbers, calculateGst, cartBilling
+NO spaces between the function name
+you can use function_name - add_cart, delete_items
+It shoulnt start with a no or a special charcter
+
+
+
+Functions can supports hoisting....
+yiu can call a function befiore definig it
+
+Builitin functions- console.log,alert, Math.random()
+
+Type of functions(UserDefinedFuntion):
+1. FunctionNane                                                     Done
+2. Function with parameters                                         Done
+3. Funtions with default parameters                                 Done
+4. Function with return Statement                                   Done
+5. Variable function - Named function,Anonymous varaible function   Done
+6. Anonymous function - setTimeOut()                                Done
+7. CallBack Functions                                               Done
+8. Arrow Function- Es6
+9. HighOrderFunvtion- Map, Reduce, filters                           Done
+10. IIFE-selfInvoking Function      Done
+11. Pure Functions
+12. Impure Functions                Done
+
+-----------------------------------------------------------------------------------------------
+2. function with Parameters:
+       function name(p1,p2,p3){
+        //block
+       }
+       name(v1,v2,v3) //here v1,v2,v3 are the arguments
+--------------------------------------------------------------------------------------------------
+3. Function  with return
+
+return - 
+This is a predfeined keyword
+This will return a a value if you define it inside the function
+After using return keyword nothing should be written
+like return "name"
+console.lob("hlooooo")❌
+
+
+syntax:
+   function name(p1,p2,p3){
+        //block
+        return
+       }
+       name(v1,v2,v3) //here v1,v2,v3 are the arguments
+---------------------------------------------------------------------------------------------------------------------------
+Function Expression : when youdefine a function to a varaible is called function expression
+
+ let fun1 =  function name(){
+    //block of code
+   }
+Differnce between 
+                function_Declartion VS     Function_Expression
+1.Syntax         function nm(){            let varainle_name = function(){
+                    //block of code           //block of code
+                    }                        }
+2.hoisting      Yes                         NO
+
+---------------------------------------------------------------------------------------------------------------
+6. Anonymous function - setTimeOut(),setInterval()
+
+These are browser functions
+
+setTimeOut(function(){},timedelay)
+
+
+setTimeOut(function(){
+    //block of code
+},2000)
+
+7.IIFE-Imediatley Invoking Function expression/selfInvokinh
+
+syntax: 
+(function(){
+    //block of code
+})
+();
+
+
+
+();❌❌
+
+
+--------------------------------------
+
+
+let a = () => //block of code
+console.log(a())
+
+arrow functions without {} will give the implict return
+arrow functions with {} then we need to define return keyword to avaoid undefined...
+
+
+
+let variable_name = (p1,p2,p....) => //block of code
+log(variable_name)
+

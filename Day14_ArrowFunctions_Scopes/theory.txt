@@ -1,0 +1,14 @@
+What is a scope?
+
+
+1. Where the varaible is defined and when can we aceess it 
+2. How long it can remain  the alive
+
+
+Var let and const
+1. Global scope  -  var,let,const
+2. Block scopes  - let and const, var will ignore the block scope
+3. Funtiona scope - var
+
+
+Shadowing-
