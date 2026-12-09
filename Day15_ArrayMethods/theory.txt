@@ -1,0 +1,39 @@
+Array :
+Array is a strcutred way to store different values in a varaible,enclosed with a [] and can be accessed using indexes..
+so each value sis called as a element , 0,1,2,3,4
+
+var a = [v1,v2,v3,v4.....]
+there is a length for the array - arrayname.length
+but the index start from 0
+
+
+
+
+//literal way
+let list = [1,2,3,4,5]
+
+
+
+Methods
+
+pop()        - Modify the orginal array
+push()       - Modify the orginal array
+unshift()    - Modify the orginal array
+shift()      - Modify the orginal array
+includes()   - No
+indexOf()   - No
+lastindexOf() -NO
+splice()
+slice()
+copywithin()
+fills()
+
+Array iTeration
+map()
+reduce()
+filter()
+sort()
+every()
+some()
+
+
