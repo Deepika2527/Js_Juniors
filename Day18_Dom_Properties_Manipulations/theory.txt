@@ -1,0 +1,27 @@
+Dom Properties
+() will not have paranthesis , these are aasined to a =
+length
+innerText
+innerHTML - will parse the tags while it is updating the text/inserting the text
+textContent
+
+
+Dom Methods()
+
+createElement()
+prepend()
+appendChil()
+append()
+remove()
+reoveChild()
+replace()
+setAttribute()
+
+
+
+task2
+1.  Create a btn and when the user cliks on the btn any alert message should be passed
+2. Create a  ul and lis of 5 items using dom manipulation
+3. Create a p tag and place it after the ul
+4. Learn what is a textNode, replace,replaceWith,remove,any pos of inserting new value between the list
+

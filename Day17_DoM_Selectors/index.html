@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dom</title>
+</head>
+<body>
+
+
+    <h1>Hello</h1>
+
+    <div class="mydiv">
+        <p>before h1</p>
+        <h1>Hello new heading</h1>
+        <p>after h1</p>
+    </div>
+    <button>Hlleo</button>
+     <!--this is for expla  -->
+     <h1>This is head1- second h1</h1>
+
+     <button class="btn" onclick="changeMe()">btn1</button>
+     <button class="btn">btn2</button>
+     <button id="btn3">Add to cart</button>
+
+
+
+     <p class="pg">para 1</p>
+     <p class="pg">para 2</p>
+     <p class="pg">para 3</p>
+     <p class="pg">para 4</p>
+     <p class="pg">para 5</p>
+
+
+     <ul>
+        <li>List 1</li>
+        <li>List 2</li>
+        <li>List 3</li>
+     </ul>
+
+
+     <section class="mydiv"></section>
+    
+    <script>
+   console.log(window)
+   console.log(window.document);
+   console.log(document);
+   console.log(document.body);
+   console.log(document.body.children[2]);
+   console.log(document.body.childNodes);
+   console.log(document.body.style);
+
+
+   document.body.style.backgroundColor = "lightgrey"
+
+
+
+console.log('------------------------------------------');
+
+   let head = document.getElementsByTagName('h1')
+   console.log(head);
+   console.log(head[0]);
+   console.log(head[1]);
+   console.log(head.length);
+   head[0].style.color = "blue"
+   head[1].style.border = "1px solid red"
+   for(let i=0;i<head.length;i++){
+    head[i].style.backgroundColor = "lightpink"
+   }
+   
+
+
+   console.log("************************");
+  let cls = document.getElementsByClassName('mydiv');
+  console.log(cls);
+
+  cls[0].style.fontSize = "10px"
+
+
+
+  btn = document.getElementsByClassName('btn')
+  console.log(btn);
+
+
+  function changeMe(){
+    btn[0].innerText = "clicked me"
+
+   
+
+  }
+  
+   for(let i=0;i<btn.length;i++){
+        btn[i].style.backgroundColor = "red"
+    }
+
+
+    console.log("------------------------");
+    let update = document.getElementById('btn3')
+    console.log(update);
+    update.style.padding = "10px"
+    update.style.borderRadius = "20px"
+
+
+
+    console.log("----------------------");
+     let pr = document.querySelector('p')
+     console.log(pr);
+     let prcls = document.querySelector('.pg')
+     console.log(prcls);
+
+    //  let nested = document.querySelector(".mydiv p")
+    //  console.log(nested);
+     
+
+
+
+     console.log("--------------------------");
+     let nested = document.querySelectorAll(".mydiv p")
+     console.log(nested);
+   
+     
+     
+     
+
+    
+    
+    
+  
+   
+   
+   
+   
+   
+   
+   
+
+
+
+
+    </script>
+    
+</body>
+</html>

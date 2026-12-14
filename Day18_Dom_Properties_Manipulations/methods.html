@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>appremd prepend</title>
+</head>
+<body>
+
+    <ul id="list">
+        <li>List 1</li>
+        <li>List 2</li>
+        <li>List 3</li>
+        <li>List 4</li>
+        <li>List 5</li>
+    </ul>
+
+
+    <script>
+        let list = document.getElementById('list')
+        console.log(list);
+
+
+        let li1 = document.createElement('li')
+        console.log(li1);
+        //append will add the ele at the end
+        li1.innerText = "List 6-New"
+        list.append(li1)
+
+        //prepend
+
+        let li2 = document.createElement('li')
+        console.log(li2);
+        //append will add the ele at the end
+        li2.innerText = "List 1-New"
+        list.prepend(li2)
+
+        //bfeore and after
+        let h = document.createElement('h1')
+        console.log(h);
+        h.textContent= "We are learning about dom methods"
+        list.before(h)
+        list.after(h)
+        l
+        
+    
+
+        
+        
+    </script>
+    
+</body>
+</html>

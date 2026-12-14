@@ -1,0 +1,17 @@
+string - 
+
+A string a collectoion of characters that is enclosed within a '',"", ``
+
+Strings are immutable
+We can access the charcters them thorugh the index values ,str[0],str[1]
+Negative index is not posible
+'123' - string
+"^&**(())"  -string
+
+
+Methods
+converstion - lower(),upper()
+Trim() - TrimStart,Trimend()
+Replace, replaceAll()
+charAt() - it will retuns the Value based on the index value provided by us, it returns "" if the length is out the range
+At()-

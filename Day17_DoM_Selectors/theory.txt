@@ -1,0 +1,30 @@
+Dom:
+
+What is Dom??
+Why we Need Dom??
+selectors?
+
+------------------------------------------------------------------------
+Dom: Document Object Model
+Document - the html file loaded into the broswer
+Object- 
+Model -The objects/nodes arranged in the tree structure
+
+Nodes:
+Every sigle object is called as a nodes
+
+element - <h1> ,<p>, <li>,<div>
+textnide - heading, para, home,products
+attributes- class,id,style,
+comment node - 
+
+
+
+
+selectors-
+
+document.getElementsByTagName('h1')   html collection [h1,h1]
+document.getElementsByClassName('myclass')  html colletion []
+document.getElementByIdName() 
+document.querySelector('.myclass')
+document.querySelectorAll('#unique) nodelist
