@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Replace and Remove</title>
+</head>
+<body>
+
+    <ul id="list">
+        <li id="item1">List 1</li>
+        <li id="item2">List 2</li>
+        <li id="item3">List 3</li>
+        <li id="item4">List 4</li>
+        <li id="item5">List 5</li>
+    </ul>
+
+    <script>
+        // The parent - needed for replaceChild() and removeChild()
+        let list = document.getElementById("list");
+
+
+        // 1. replaceWith() - called on the OLD element itself
+        let newItem1 = document.createElement("li");
+        newItem1.textContent = "Replaced using replaceWith()";
+
+        let item2 = document.getElementById("item2");
+        console.log(item2.replaceWith(newItem1));      // undefined - returns nothing
+
+
+        // 2. replaceChild() - called on the PARENT
+        //    order: (new element, old element)
+        let newItem2 = document.createElement("li");
+        newItem2.textContent = "Replaced using replaceChild()";
+
+        let item3 = document.getElementById("item3");
+        let oldItem = list.replaceChild(newItem2, item3);
+        console.log(oldItem.textContent);              // "List 3" - returns the replaced element
+
+
+        // 3. remove() - called on the element itself
+        let item4 = document.getElementById("item4");
+        console.log(item4.remove());                   // undefined - returns nothing
+
+
+        // 4. removeChild() - called on the PARENT
+        let item5 = document.getElementById("item5");
+        let removedItem = list.removeChild(item5);
+        console.log(removedItem.textContent);          // "List 5" - returns the removed element
+    </script>
+
+</body>
+</html>
