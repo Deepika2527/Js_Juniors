@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dom Traversal</title>
+</head>
+<body>
+    <h1>List</h1>
+    <ul id="list">
+        <li>list 1</li>
+        <li>list 2</li>
+        <li>list 3</li>
+        <li>list 4</li>
+        <li>list 5</li>
+    </ul>
+
+    <p>This is para</p>
+
+
+    <script>
+        let list = document.getElementById("list")
+
+
+        console.log(list);
+
+        //parent
+        console.log(list.parentElement);
+        console.log(list.parentNode);
+
+        //Task what is the exact deiffernce between parentElement and parentNode
+
+        //childrem
+        console.log(list.children);
+        console.log(list.childNodes);
+        
+        
+        
+        //sibiling
+
+        console.log(list.nextSibling);
+        console.log(list.nextElementSibling);
+        console.log(list.previousSibling);
+        console.log(list.previousElementSibling);
+        
+
+
+
+        //htmlcollection vs nodelist
+
+        //differnce 1- live collection update vs static
+
+        let lst = document.getElementById("list")
+
+        let tagli = document.getElementsByTagName('li')
+        let queryli = document.querySelectorAll('li')
+        
+        
+        console.log(lst);
+        console.log(tagli);
+        console.log(queryli);
+
+
+        console.log(tagli.length);
+        console.log(queryli.length);
+
+
+        let newList = document.createElement("li")
+        console.log(newList);
+        newList.innerText = "list 6"
+
+        lst.append(newList)
+        console.log(tagli.length);
+        console.log(queryli.length);
+
+
+        //foreeach
+        console.log("Differnce 2-----------------------");
+        
+        let a = document.getElementsByTagName('li');
+        let b=  document.querySelectorAll('li')
+
+
+        // for(let i=0;i<a.length;i++){
+        //     console.log(a[i].innerText);
+            
+        // }
+
+    //    a.forEach((item)=>{
+    //     console.log(a.item);
+        
+    //    })
+
+
+
+       b.forEach((item)=>{
+        console.log(item.innerText);
+        
+       })
+
+    console.log("On html collection we cant use forEcah but we can covert that using Array.from(iterable)");
+    
+       Array.from(a).forEach((it)=>{
+        console.log(it.innerHTML);
+        
+       })
+        
+        
+        
+        
+        
+
+
+
+        
+        
+        
+    </script>
+    
+</body>
+</html>

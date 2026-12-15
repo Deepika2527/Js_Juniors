@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ClassList ClassName</title>
+    <style>
+        .new{
+            border: 1px solid green;
+        }
+
+    </style>
+</head>
+<body>
+
+
+   <div id="box" class="active">
+       hello
+   </div>
+
+
+
+   <section class="section" id="sect"></section>
+
+   <script>
+    let ele = document.getElementById('box')
+    console.log(ele);
+    
+    console.log(ele.classList);
+    console.log(ele.className);
+
+    //classlist
+    ele.classList.add('newclass')
+    console.log(ele);
+    ele.classList.add('new','active1')
+    console.log(ele);
+    //remove
+    ele.classList.remove('active1');
+    console.log(ele);
+    //toggle
+    ele.classList.toggle('newtestcls')
+    console.log(ele);
+    ele.classList.toggle("newclass")
+    console.log(ele);
+   console.log( ele.classList.contains('active'));
+
+
+
+   let newSection = document.getElementById("sect")
+   console.log(newSection);
+   console.log(newSection.className);
+   newSection.className = 'active'
+    console.log(newSection);
+     newSection.className = 'updated'
+    console.log(newSection);
+     newSection.className = 'active active'
+    console.log(newSection);
+
+   
+   
+   
+    
+
+    
+    
+
+
+    
+    
+
+
+   </script>
+    
+</body>
+</html>
