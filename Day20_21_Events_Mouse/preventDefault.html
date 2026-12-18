@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PreventDeafult</title>
+</head>
+<body>
+
+    <form action="" id="myform">
+        <input type="text" name="nm" id="" placeholder="Enter Name">
+
+        <button type="submit">Submit</button>
+
+    </form>
+
+
+    <script>
+
+
+let myform = document.getElementById("myform")
+console.log(myform);
+
+myform.addEventListener("submit",function(e){
+    e.preventDefault()
+
+    console.log("Form has been submitted");
+    
+})
+
+
+    </script>
+    
+</body>
+</html>

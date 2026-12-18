@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Differnce</title>
+  </head>
+  <body>
+    <div id="mydiv">
+      <button id="btn1">Button1</button>
+      <button id="btn2">Button2</button>
+    </div>
+
+    <script>
+      let div = document.getElementById("mydiv");
+      let btn1 = document.getElementById("btn1");
+      let btn2 = document.getElementById("btn2");
+
+
+
+      
+      btn1.addEventListener('click',function(e){
+        //  e.stopPropagation()
+        console.log("Button 1 is clicked");
+        
+      })
+      btn1.addEventListener("click",function(){
+       
+        console.log("Button 1 is 2nd time");
+        
+      })
+      btn1.addEventListener("click",function(){
+        console.log("Button 1 is clicked 3 time");
+        
+      })
+
+
+    //   div.addEventListener("click",function(e){
+    //          console.log("Div is clikced");
+             
+    //   })
+
+
+      //button 2
+
+       btn2.addEventListener('click',function(e){
+        console.log("Button 2 is clicked for the 1st time");
+        e.stopImmediatePropagation()
+        
+      })
+      btn2.addEventListener("click",function(){
+        console.log("Button 2 is 2nd time");
+        
+
+        
+      })
+      btn2.addEventListener("click",function(){
+        console.log("Button 2 is clicked 3 time");
+        
+      })
+       div.addEventListener("click",function(e){
+             console.log("Div is clikced");
+             
+      })
+
+
+
+    </script>
+  </body>
+</html>

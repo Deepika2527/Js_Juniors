@@ -1,0 +1,56 @@
+there will be 3 ways to write the events
+1. Inline - onclick,ondblclick,onmouseover,onmouseout
+2. AddEvenetListener - 3 parameter , we are focus on 2 parameters
+ele.AddEvenetListener('click',function(){
+    //logic
+})
+3. Dom Traditional EventHandling()
+ele.onclick = fucntion(){
+    //logi
+}
+
+
+
+AddEvenetListener- most used one, this will handle multiple handlers,
+
+Types of event handlers based on user interaction and browser activites
+
+
+Mouse events
+1. click
+2. ddlclick
+3.mouseover
+4.mouseout
+5.mousedown
+6. mosueup
+7. contextMenu
+
+Keyword:
+keydown
+keypress
+keyup
+
+
+formEvents:
+input:
+change:
+
+focus
+blur
+submit
+
+
+
+Window/document EventHandling
+load
+resize
+scroll
+
+
+
+clipbaord
+cut
+copy
+paste
+
+

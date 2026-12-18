@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>List</title>
+</head>
+<body>
+
+    <div id="box">
+        <button>Red</button>
+        <button>Green</button>
+        <button>Blue</button>
+        <h1>Hello</h1>
+    </div>
+    <p id="result"></p>
+
+
+    <script>
+
+        let box = document.getElementById("box");
+        let res = document.getElementById("result")
+        box.addEventListener("click",function(event){
+            if(event.target.tagName === "BUTTON"){
+                console.log(event.target);
+                console.log(event.currentTarget);
+                
+                
+                res.textContent = `You clicked ${event.target.textContent}`
+            }
+
+        })
+
+    </script>
+    
+</body>
+</html>

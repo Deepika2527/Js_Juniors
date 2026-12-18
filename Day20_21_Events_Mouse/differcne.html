@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EventTarget vs Value</title>
+</head>
+<body>
+
+
+    <input type="text" id="username" placeholder="Enter Your Name..">
+
+
+    <script>
+    //     let input = document.getElementById("username")
+    // input.addEventListener("input",function(event){
+    //     console.log(event, "returns an event obj");
+    //     console.log(event.target, "iden the ele that triggred the event");
+    //     console.log(event.target.value);
+        
+    // })
+
+
+    let ele = document.getElementById("username")
+    ele.addEventListener("input",function(){
+        console.log(ele.value);
+        
+    })
+    </script>
+    
+</body>
+</html>

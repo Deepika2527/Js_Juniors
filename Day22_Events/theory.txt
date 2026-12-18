@@ -1,0 +1,13 @@
+EventPropgation:
+
+
+These are classified into 2 Types
+1. EventBubbling
+2. Event Capturing
+
+
+eventTarget
+currentTarget
+stopPropagation()
+stopImmediatePropagation()
+Event Delegation

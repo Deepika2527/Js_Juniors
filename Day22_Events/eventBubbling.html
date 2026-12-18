@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bubbling</title>
+    <style>
+      #gp,
+      #p,
+      #ch,
+      #gch {
+        border: 2px solid red;
+        padding: 10px;
+        margin: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="gp">
+      Grand Parent
+      <div id="p">
+        Parent
+        <div id="ch">
+          Child
+          <div id="gch">Grand Child</div>
+        </div>
+      </div>
+    </div>
+
+
+
+    <div id="div" style="border: 1px solid red;">
+        <button type="button">Clikme</button>
+    </div>
+
+    <script>
+      let gp = document.getElementById("gp");
+      let p = document.getElementById("p");
+      let ch = document.getElementById("ch");
+      let gch = document.getElementById("gch");
+
+     
+
+
+
+    //   gch.addEventListener('click',function(){
+        
+    //     alert("clicked GCh")
+       
+        
+    //   })
+
+    //   ch.addEventListener('click',function(event){
+        
+    //     alert("clicked Child")
+    //     console.log(event.currentTarget);
+    //     console.log(event.target);
+        
+        
+    //     // event.stopPropagation()
+        
+    //   })
+
+    //    p.addEventListener('click',function(){
+        
+    //     alert("clicked parent")
+        
+        
+    //   })
+
+
+    //   gp.addEventListener('click',function(){
+        
+    //     alert("clicked Gp")
+        
+    //   })
+
+
+
+    //   document.getElementById("div").addEventListener('click',function(e){
+    //     console.log("Target", e.currentTarget);
+    //     console.log("CurrentTarget", e.target);
+        
+        
+    //   })
+     
+
+
+
+
+
+    </script>
+  </body>
+</html>

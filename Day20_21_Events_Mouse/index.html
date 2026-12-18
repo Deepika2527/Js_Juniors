@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EventHandlers</title>
+  </head>
+  <body>
+    <!-- inline event handling -->
+
+    <!-- <button onclick="alert('added to cart')">Add to cart</button> -->
+
+    <button  id="click">Add to cart</button>
+
+    <script>
+      let btn = document.getElementById("click");
+      console.log(btn);
+
+      //addEvenetListener
+      btn.addEventListener('click',function(){
+        alert("Product added to cart")
+      })
+
+      // btn.addEventListener("mouseout",()=>{
+      //   alert("Cursor is out of the mouse")
+      // })
+
+
+      btn.addEventListener("contextmenu",()=>{
+        console.log("Rightclicked");
+        
+      })
+
+    //   btn.onclick = function () {
+    //     alert("traditonal way");
+    //   };
+    //   btn.ondblclick = function(){
+    //     alert("Clicking twicing")
+    //     btn.innerText = "Added"
+    //     btn.style.color = "red"
+    //   }
+
+    //   function message() {
+    //     alert("helo allo");
+    //   }
+    </script>
+  </body>
+</html>

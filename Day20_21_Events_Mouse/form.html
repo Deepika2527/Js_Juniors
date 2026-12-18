@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form events</title>
+  </head>
+  <body>
+    <form action="">
+      <input type="text" name="" id="nm" placeholder="Enter Your Name ..." />
+      <br /><br />
+      <input type="email" name="" id="em" placeholder="enetr your email..." />
+    </form>
+    
+    <p id="error"></p>
+
+    <!-- dropdown -->
+
+    <select name="" id="courses">
+      <option value="">SelectCourse</option>
+      <option value="Pfs">Pfs</option>
+      <option value="Jfs">Jfs</option>
+      <option value="Da">Da</option>
+    </select>
+
+    <p id="mgs"></p>
+
+    <script>
+      // let input = document.getElementById("nm")
+      // input.addEventListener("focus",function(){
+      //     input.style.border = "5px solid green";
+      //     document.getElementById("mgs").innerText = `Welcome user`
+      // })
+
+      // input.addEventListener("blur",()=>{
+      //     input.style.backgroundColor = "lightgrey"
+
+      // })
+
+      //   let err = document.getElementById("error")
+      //   let em = document.getElementById("em")
+
+      // em.addEventListener('blur',function(){
+      //     console.log(em.value);
+      //     if(em.value === ""){
+      //         err.innerText = "Email Is is Madatory"
+      //         err.style.color = "red"
+      //     }
+
+      // })
+
+      //input and change
+      let nm = document.getElementById("nm");
+      nm.addEventListener("input", function () {
+        console.log("input:, ", nm.value);
+      });
+    //   console.log(nm.value);
+      
+      nm.addEventListener("change", () => {
+        console.log("change:, ", nm.value);
+      });
+
+
+
+      let course = document.getElementById('courses')
+      let msg = document.getElementById("mgs")
+
+      course.addEventListener("change", function(){
+        msg.innerText = "Selected Course : " + course.value
+      })
+
+
+
+
+
+    </script>
+  </body>
+</html>
