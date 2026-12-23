@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Theme</title>
+</head>
+<body>
+
+    <button onclick="darkTheme()">Dark Theme</button>
+    <button onclick="lightTheme()">Light Theme</button>
+
+
+
+
+
+    <script>
+
+        function darkTheme(){
+            console.log("hey Im darktheme");
+            document.body.style.backgroundColor = "black";
+            document.body.style.color = "white"
+
+            localStorage.setItem("theme","dark")
+            
+        }
+        function lightTheme(){
+            console.log("Im light theme");
+            document.body.style.backgroundColor ="white"
+            document.body.style.color = "black";
+            localStorage.setItem("theme","light")
+            
+
+        }
+        let theme = localStorage.getItem("theme");
+
+        if(theme === "dark"){
+            darkTheme()
+        }
+        else{
+            lightTheme()
+        }
+
+
+    </script>
+    
+</body>
+</html>

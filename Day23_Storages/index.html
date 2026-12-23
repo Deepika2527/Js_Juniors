@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Storages</title>
+</head>
+<body>
+    
+
+
+    <button onclick="clickMe()">click me</button>
+
+
+
+    <script>
+        function clickMe(){
+            console.log("hello");
+            
+        }
+
+
+        //localstorage
+
+        localStorage.setItem('Course','Js');
+        localStorage.setItem('Duration','1.5 month');
+        localStorage.setItem('price',9000);
+        //updatin the value
+        localStorage.setItem("price",'3000')
+        //retriveItem
+        let x = localStorage.getItem("price");
+        console.log(x);
+        console.log(typeof (x));
+        console.log(localStorage.getItem("InstitueName"))
+
+        //remove a key
+        
+        localStorage.removeItem('Duration');
+
+        localStorage.clear();
+
+
+
+        //storing an array
+        let Fruits = ["Apple","Kiwi","Mango","BlackGrapes"];
+        console.log(Fruits);
+        console.log(Fruits[0]);
+
+        console.log(("-------------------"));
+        
+
+        localStorage.setItem('fruits',JSON.stringify(Fruits))
+        
+
+        // let data = localStorage.getItem("fruits")
+        // console.log(data[2]);
+
+        // let res = JSON.parse(data)
+        // console.log(res);
+        // console.log(res[0]);
+
+
+        let data = JSON.parse(localStorage.getItem("fruits"))
+        console.log(data);
+        console.log(data[0]);
+
+
+
+        console.log("Using Objects");
+
+        let student = {
+            name : "Rachel",
+            mode : "Online",
+            course : "pfs"
+        }
+
+
+        localStorage.setItem('Student',JSON.stringify(student))
+
+
+        console.log(localStorage.getItem("Student"));
+        console.log(typeof localStorage.getItem("Student"));
+        
+
+
+        let res = JSON.parse(localStorage.getItem('Student'))
+        console.log(res);
+        console.log(typeof res);
+
+
+
+        localStorage.setItem('myname','Madhav')
+        localStorage.setItem('myage',22)
+        let age = localStorage.getItem('myage')
+        console.log(age);
+        console.log(typeof age);
+
+
+        let stud = {
+            name : "Madhav",
+            mode : "Online",
+            course : "pfs with ai"
+        }
+        
+        localStorage.setItem('Stud',JSON.stringify(stud))
+
+        let mydt = localStorage.getItem('Stud')
+        console.log(mydt.name);
+
+        let updated = JSON.parse(mydt)
+        console.log(updated);
+        console.log(updated.course);
+        
+        
+        
+        
+        
+
+
+
+        
+        
+        
+
+        
+        
+
+
+
+        
+        
+        
+
+
+        
+
+
+
+
+    </script>
+
+
+    
+</body>
+</html>
